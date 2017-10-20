@@ -8,10 +8,15 @@ We plan to gather issues and comments we notice with the CTA 1DC dataset here, a
 
 # IRFs
 
+1. CTA will have per-run IRFs. Distributing only a CALDB isn't realistic. We should distribute per-run IRFs so that it becomes clear to people that work on IRFs (smaller size for a given precision) is needed.
 1. hdu='BACKGROUND' column name is BGD instead of BKG
-2. hdu='BACKGROUND' data units are 1/s/MeV/sr are unrecognised
+1. hdu='BACKGROUND' data units are 1/s/MeV/sr are unrecognised
+
+# Index files
 
 # Observation pattern
 
 1. AGNs are all on-centered --> no spectra possible
 Christoph already complained about this here: https://forge.in2p3.fr/boards/242/topics/2029
+
+# XML model files

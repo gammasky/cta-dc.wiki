@@ -14,6 +14,8 @@ We plan to gather issues and comments we notice with the CTA 1DC dataset here, a
 
 # Index files
 
+There are two sets of index files. Either index files aren't needed, then they shouldn't be distributed. Or the format should be standardised.
+
 # Observation pattern
 
 1. AGNs are all on-centered --> no spectra possible

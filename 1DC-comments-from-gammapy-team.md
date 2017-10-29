@@ -8,9 +8,16 @@ We plan to gather issues and comments we notice with the CTA 1DC dataset here, a
 
 # IRFs
 
+## Per-run IRFs instead of CALDB
+
 1. CTA will have per-run IRFs. Distributing only a CALDB isn't realistic. We should distribute per-run IRFs so that it becomes clear to people that work on IRFs (smaller size for a given precision) is needed.
+
+## Format background IRF according to spec
+
 1. hdu='BACKGROUND' column name is BGD instead of BKG
 1. hdu='BACKGROUND' data units are 1/s/MeV/sr are unrecognised
+
+Christoph already reported this issue: https://forge.in2p3.fr/boards/236/topics/1824?r=2314#message-2314
 
 # Index files
 

@@ -28,4 +28,6 @@ There are two sets of index files. Either index files aren't needed, then they s
 1. AGNs are all on-centered --> no spectra possible
 Christoph already complained about this here: https://forge.in2p3.fr/boards/242/topics/2029
 
-# XML model files
+# Model files
+
+1. The diffuse model `cube_iem.fits.gz` file is huge (800 MB). One reason is that it's stored as 8-bit floats. It should be stored as 4-bit floats, which is fully sufficient for accuracy, but then uses significantly less storage space.
